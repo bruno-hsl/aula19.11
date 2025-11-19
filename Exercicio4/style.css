@@ -1,0 +1,140 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #050505;
+    color: #fff;
+}
+
+.catalogo {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.filme-destaque {
+    background-image: url("https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c");
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    min-height: 260px;
+    position: relative;
+    overflow: hidden;
+}
+
+ilme-destaque::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.1));
+}
+
+.filme-destaque .info {
+    position: relative;
+    z-index: 1;
+    padding: 40px;
+    max-width: 50%;
+}
+
+.filme-destaque h1 {
+    margin: 0 0 10px;
+    font-size: 32px;
+}
+
+.filme-destaque p {
+    margin: 0 0 20px;
+    color: #ddd;
+}
+
+.filme-destaque button {
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+    background: #e50914;
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.linha {
+    position: relative;
+}
+
+.linha {
+    position: relative;
+    margin-top: 30px;
+}
+
+.linha h2 {
+    margin-bottom: 10px;
+}
+
+/* Área onde os cards deslizam */
+.carousel {
+    display: flex;
+    gap: 15px;
+    overflow-x: auto;
+    padding: 10px 0 20px;
+    scroll-behavior: smooth;
+}
+
+/* Scrollbar opcional */
+.carousel::-webkit-scrollbar {
+    height: 6px;
+}
+
+.carousel::-webkit-scrollbar-thumb {
+    background: #444;
+    border-radius: 3px;
+}
+
+.card {
+    min-width: 320px;
+    /* largura grande para parecer card de filme */
+    height: 180px;
+    border-radius: 12px;
+    color: white;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+    padding-bottom: 10px;
+    background-size: cover;
+    background-position: center;
+    cursor: pointer;
+    transition: transform .3s, box-shadow .3s;
+}
+
+/* animação ao passar o mouse */
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.7);
+}
+
+.seta {
+    position: absolute;
+    top: 60%;
+    transform: translateY(-50%);
+    z-index: 5;
+    background: rgba(255, 255, 255, 0.18);
+    border: none;
+    color: white;
+    font-size: 30px;
+    padding: 4px 10px;
+    cursor: pointer;
+    border-radius: 8px;
+    backdrop-filter: blur(4px);
+    transition: background .3s;
+}
+
+.seta.esquerda {
+    left: 0;
+}
+
+.seta.direita {
+    right: 0;
+}
+
+.seta:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
